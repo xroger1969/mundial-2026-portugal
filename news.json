@@ -2,9 +2,20 @@
   "provider": "gnews.io",
   "topic": "Mundial 2026",
   "status": "ok",
-  "updatedAt": "2026-12-26T13:26:02.587Z",
-  "message": "Notícias mantidas em cache para poupar a quota da GNews.",
+  "updatedAt": "2026-12-26T22:06:55.845Z",
+  "message": "Notícias atualizadas automaticamente. Artigos recebidos: 1.",
   "query": "Mundial 2026 futebol Portugal",
-  "totalArticles": 149,
-  "articles": []
+  "totalArticles": 150,
+  "articles": [
+    {
+      "title": "Portugal e portugueses em destaque mundial em 2026",
+      "description": "Um ano de conquistas desportivas para Portugal, apesar da desilusão no Campeonato do Mundo de futebol. Conheça os destaques.",
+      "content": "O Campeonato do Mundo de futebol transformou-se na maior desilusão desportiva de 2026, face às expetativas elevadas criadas à volta de Cristiano Ronaldo e companhia, ainda que possamos dizer que fomos afastados pela seleção que se sagraria campeã, a ... [1258 chars]",
+      "url": "https://www.jn.pt/opiniao/artigo/um-ano-que-colocou-portugal-e-portugueses-nas-bocas-do-mundo/18162763",
+      "image": "https://staticx.noticiasilimitadas.pt/jn/b08c3666-ee13-4e1c-89f0-1699abd5fb9d_1200x675.jpg",
+      "publishedAt": "2026-12-26T08:36:00Z",
+      "sourceName": "Jornal de Notícias",
+      "sourceUrl": "https://www.jn.pt"
+    }
+  ]
 }

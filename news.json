@@ -3,7 +3,7 @@
   "topic": "Mundial 2026",
   "status": "ok",
   "updatedAt": "2026-12-30T21:38:06.153Z",
-  "message": "Notícias atualizadas automaticamente. Artigos recebidos: 2.",
+  "message": "Notícias mantidas em cache para poupar a quota da GNews.",
   "query": "Mundial 2026 futebol Portugal",
   "totalArticles": 151,
   "articles": [
